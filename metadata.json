@@ -1,0 +1,6 @@
+{
+  "name": "BitePoint",
+  "description": "2D side-view manual driving test game focused on mastering the clutch bite point, hill starts, gear shifting, and smooth throttle control.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

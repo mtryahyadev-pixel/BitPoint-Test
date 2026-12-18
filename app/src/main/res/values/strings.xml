@@ -1,0 +1,56 @@
+<resources>
+    <string name="app_name">BitePoint</string>
+    <string name="tagline">Master the clutch bite point</string>
+    <string name="btn_start_exam">Start Exam</string>
+    <string name="btn_free_practice">Free Practice</string>
+    <string name="section_exam_stages">Exam Stages</string>
+    <string name="section_how_it_works">Quick Primer</string>
+    <string name="primer_step_1">Press Clutch fully to shift into 1st gear.</string>
+    <string name="primer_step_2">Ease Clutch up to the amber Bite Zone.</string>
+    <string name="primer_step_3">Add gentle Gas, release Handbrake, glide out.</string>
+
+    <string name="label_clutch">CLUTCH</string>
+    <string name="label_brake">BRAKE</string>
+    <string name="label_gas">GAS</string>
+    <string name="label_drag">DRAG</string>
+    <string name="label_bite">BITE</string>
+    <string name="label_rpm">RPM</string>
+    <string name="label_kmh">km/h</string>
+    <string name="label_temp">CLUTCH</string>
+    <string name="label_slope">SLOPE</string>
+    <string name="label_score">SCORE</string>
+    <string name="label_start_engine">START</string>
+    <string name="label_handbrake">P</string>
+    <string name="label_stalled">STALLED</string>
+    <string name="label_hold">HOLD</string>
+    <string name="label_guide">GUIDE</string>
+    <string name="label_reset">Reset</string>
+    <string name="label_stop_zone">STOP</string>
+    <string name="label_dock_zone">DOCK</string>
+    <string name="label_finish_zone">FINISH</string>
+
+    <string name="stage_free_title">Free Practice</string>
+    <string name="stage_free_sub">Custom slope sandbox with live bite-point tools</string>
+
+    <string name="result_passed">EXAM PASSED</string>
+    <string name="result_failed">EXAM FAILED</string>
+    <string name="result_score_label">Final Score</string>
+    <string name="result_time_label">Time</string>
+    <string name="result_stalls_label">Stalls</string>
+    <string name="result_rollback_label">Max Roll</string>
+    <string name="result_heat_label">Peak Temp</string>
+    <string name="result_faults_title">Examiner Fault Sheet</string>
+    <string name="result_clean_drive">Clean drive! Zero fault deductions.</string>
+    <string name="btn_retry">Retry</string>
+    <string name="btn_next_stage">Next Stage</string>
+    <string name="btn_stages">Stages</string>
+    <string name="btn_back">Back</string>
+    <string name="cd_toggle_audio">Toggle engine sound</string>
+    <string name="cd_toggle_haptics">Toggle vibration feedback</string>
+    <string name="cd_reset_stage">Reset car to start</string>
+    <string name="cd_back_home">Back to stages</string>
+    <string name="cd_hero_road">Red learner car climbing a sunlit hill road</string>
+    <string name="cd_handbrake">Toggle handbrake</string>
+    <string name="cd_ignition">Start engine ignition</string>
+    <string name="cd_stage_star">Earned star</string>
+</resources>
